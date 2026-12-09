@@ -1,1 +1,1 @@
-Playing R2V at WAN.
+Playing Omni R2V at HappyWAN.
